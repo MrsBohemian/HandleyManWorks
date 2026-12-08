@@ -169,6 +169,34 @@
 
 /* Handley Man interactive areas */
 .man-hotspot{z-index:5}.man-hotspot.open{z-index:11}.man-hotspot .hotspot-menu a{position:static;transform:none;white-space:normal;color:#f5eee3;text-shadow:none;font:400 clamp(16px,1.6vw,27px)/1.15 Anton,sans-serif;padding:7px 12px;background:rgba(92,31,16,.9);border-radius:4px;text-decoration:none}.man-hotspot .hotspot-menu a:hover,.man-hotspot .hotspot-menu a:focus-visible{color:#fff;background:#903418;text-decoration:underline}.man-hotspot .hotspot-menu{inset:auto;display:flex;flex-direction:column;gap:5px;width:max-content;max-width: min(28vw,350px)}.man-logo .hotspot-menu{left:95%;top:0}.man-logo .hotspot-menu a{font-family:'Lobster Two',cursive;font-weight:700}.man-electrical{left:36%;top:48%;width:18%;height:38%}.man-electrical .hotspot-menu{left:5%;bottom:85%}.man-services{left:15%;top:30%;width:20%;height:24%}.man-services .hotspot-menu{left:10%;top:10%}.man-entry{position:absolute;z-index:5;left:21%;bottom:5%;background:#f5eee3;color:#903418;padding:8px 14px;border-radius:4px;font:400 clamp(15px,1.5vw,24px) Anton,sans-serif;text-decoration:none}.man-entry:hover{text-decoration:underline}.man-entry:focus-visible{outline:3px solid #ea7925}@media(max-width:640px),(max-width:950px) and (orientation:portrait){.man-logo .hotspot-menu{left:100%;top:-15%;max-width:52vw}.man-electrical{left:53%;top:60%;width:40%;height:30%}.man-electrical .hotspot-menu{left:auto;right:0;bottom:80%;max-width:50vw}.man-services{left:5%;top:50%;width:42%;height:15%}.man-services .hotspot-menu{left:0;top:0;max-width:55vw}.man-hotspot .hotspot-menu a{font-size:clamp(13px,3.5vw,19px);padding:6px 8px}.man-entry{left:8%;bottom:3%;font-size:clamp(13px,3.7vw,20px)}}
+
+/* Integrate Handley Man labels into the illustrated scene */
+.man-hotspot .hotspot-menu{position:absolute;inset:0;display:block;width:auto;max-width:none}
+.man-hotspot .hotspot-menu a{position:absolute;display:block;width:max-content;max-width:none;padding:4px 6px;background:transparent;border:0;border-radius:0;color:#f5eee3;text-shadow:0 2px 3px #57200e,0 0 7px #57200e;font:400 clamp(17px,1.65vw,29px)/1.12 Anton,sans-serif;white-space:nowrap}
+.man-hotspot .hotspot-menu a:hover,.man-hotspot .hotspot-menu a:focus-visible{background:transparent;color:#fff;text-decoration:underline}
+.man-logo .hotspot-menu a{font-family:'Lobster Two',Georgia,cursive;font-size:clamp(21px,2.05vw,35px);font-weight:700}
+.man-logo .hotspot-menu a:nth-child(1){right:76%;top:3%;transform:rotate(-48deg)}
+.man-logo .hotspot-menu a:nth-child(2){left:79%;top:6%;transform:rotate(40deg)}
+.man-logo .hotspot-menu a:nth-child(3){left:75%;top:83%;transform:rotate(-24deg)}
+.man-electrical .hotspot-menu a:nth-child(1){left:-10%;top:8%;transform:rotate(-19deg)}
+.man-electrical .hotspot-menu a:nth-child(2){left:6%;top:30%;transform:rotate(-19deg)}
+.man-services .hotspot-menu a:nth-child(1){left:0;top:0;transform:rotate(-12deg)}
+.man-services .hotspot-menu a:nth-child(2){left:4%;top:27%;transform:rotate(-12deg)}
+.man-services .hotspot-menu a:nth-child(3){left:8%;top:54%;transform:rotate(-12deg)}
+.man-services .hotspot-menu a:nth-child(4){left:12%;top:81%;transform:rotate(-12deg)}
+.man-entry{background:transparent;padding:4px 6px;color:#f5eee3;text-shadow:0 2px 4px #57200e,0 0 6px #57200e;font-family:'Lobster Two',Georgia,cursive;font-weight:700;font-size:clamp(17px,1.7vw,28px)}
+@media(max-width:640px),(max-width:950px) and (orientation:portrait){
+.man-hotspot .hotspot-menu a{font-size:clamp(14px,3.7vw,20px);white-space:normal;max-width:48vw;transform:none!important}
+.man-logo .hotspot-menu a{font-family:'Lobster Two',Georgia,cursive;font-size:clamp(16px,4.2vw,23px)}
+.man-logo .hotspot-menu a:nth-child(1){left:100%;right:auto;top:-10%}
+.man-logo .hotspot-menu a:nth-child(2){left:100%;top:30%}
+.man-logo .hotspot-menu a:nth-child(3){left:100%;top:85%}
+.man-electrical .hotspot-menu a:nth-child(1){left:0;top:0}
+.man-electrical .hotspot-menu a:nth-child(2){left:0;top:36%}
+.man-services .hotspot-menu a:nth-child(n){left:0}
+.man-entry{font-size:clamp(15px,4vw,23px)}
+}
+
 </style>
 </head>
 <body>
