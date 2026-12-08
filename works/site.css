@@ -41,3 +41,6 @@ main section.leader{grid-template-columns:minmax(220px,320px) minmax(0,1fr);gap:
 main section.leader p{max-width:75ch}
 footer{font-size:.85rem;padding:1rem}
 @media(max-width:700px){html{font-size:19px}header{padding:.8rem 1rem}nav a{font-size:.85rem}main{padding:1.25rem 1rem 2rem}main section.leader{grid-template-columns:1fr;gap:1rem}h1{font-size:2.5rem}}
+
+/* Brand subheadings */
+ h2,h3,h4,h5,h6{font-family:'Lobster Two',Georgia,serif;font-weight:700}
