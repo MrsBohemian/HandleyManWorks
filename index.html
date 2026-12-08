@@ -125,6 +125,14 @@
     .handley-works { left: 29%; top: 17%; }
     .handley-man { left: 23%; top: 75%; }
   }
+
+.works-nav{position:absolute;z-index:3;top:9%;right:3%;width:34%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(5px,1vw,14px);font-family:system-ui,sans-serif}
+.works-nav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px;color:#fff;background:rgba(21,49,53,.83);border:1px solid rgba(255,255,255,.75);border-radius:4px;font-size:clamp(11px,1.05vw,17px);font-weight:650;text-decoration:none;box-sizing:border-box}
+.works-nav a:hover,.works-nav a:focus-visible{background:#235c60;outline:3px solid #ea7925;outline-offset:2px}
+.works-nav a:nth-child(n+5){font-size:clamp(10px,.9vw,14px);min-height:36px;background:rgba(21,49,53,.72)}
+@media (max-width:640px),(max-width:950px) and (orientation:portrait){.works-nav{top:2%;right:2%;width:49%;gap:4px}.works-nav a{font-size:clamp(9px,2.45vw,14px);min-height:36px;padding:4px}.works-nav a:nth-child(n+5){font-size:clamp(9px,2.1vw,12px);min-height:28px}}
+@media (max-height:480px) and (orientation:landscape){.works-nav{top:2%;gap:4px}.works-nav a{min-height:30px;padding:4px}}
+
 </style>
 </head>
 <body>
@@ -135,6 +143,7 @@
     </div>
     <img class="logo handley-man" src="handleyman.png" alt="The Handley Man">
     <img class="logo handley-works" src="handleyworks.png" alt="Handley Works">
+    <nav class="works-nav" aria-label="Handley Works services and information"><a href="works/transit.html">Transit & Public Infrastructure</a><a href="works/development.html">Real Estate & Community Development</a><a href="works/housing.html">Housing & ADUs</a><a href="works/circular.html">Creative & Circular Construction</a><a href="works/about.html">About & Leadership</a><a href="works/procurement.html">Procurement & Contracting</a><a href="works/projects.html">Projects & Portfolio</a><a href="works/contact.html">Contact</a></nav>
   </main>
 </body>
 </html>
