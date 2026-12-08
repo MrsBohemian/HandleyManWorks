@@ -149,7 +149,9 @@
 .hotspot-city a:nth-child(2){left:calc(43% + 6vw);bottom:120%;transform:rotate(-55deg)}
 .hotspot-shelter a:nth-child(1){left:0;top:-9%;transform:rotate(-15deg);font-size:clamp(14px,1.4vw,24px)}
 .hotspot-shelter a:nth-child(2){left:30%;top:32%;white-space:normal;width:65%;text-align:center;font-size:clamp(18px,2vw,34px);color:#f5eee3;text-shadow:1px 2px 3px #151515,0 0 8px #151515}
-.hotspot-shelter a:nth-child(2):hover,.hotspot-shelter a:nth-child(2):focus-visible{color:#f5eee3}
+.hotspot-shelter a:nth-child(2){box-sizing:border-box;background:rgba(21,21,21,.72);border-radius:5px;padding:12px 18px;width:max-content;max-width:65%;left:62.5%;transform:translateX(-50%);text-shadow:0 2px 3px #151515}
+.hotspot-shelter a:nth-child(2):hover{color:#f5eee3;background:rgba(21,21,21,.82);outline:none;text-decoration:none}
+.hotspot-shelter a:nth-child(2):focus-visible{color:#f5eee3;outline:2px solid #f5eee3;outline-offset:3px;text-decoration:none}
 @media(max-width:640px),(max-width:950px) and (orientation:portrait){
 .hotspot-city{left:4%;top:32%;width:49%;height:17%}
 .hotspot-shelter{left:55%;top:12%;width:43%;height:36%}
@@ -160,7 +162,7 @@
 .hotspot-city a:nth-child(1){left:4%;bottom:110%;width:48vw}
 .hotspot-city a:nth-child(2){left:4%;bottom:45%;width:48vw}
 .hotspot-shelter a:nth-child(1){left:-10%;top:-25%;width:44vw;font-size:clamp(13px,3.5vw,18px)}
-.hotspot-shelter a:nth-child(2){left:5%;top:32%;width:90%;font-size:clamp(14px,4vw,21px)}
+.hotspot-shelter a:nth-child(2){left:5%;top:32%;width:90%;max-width:90%;transform:none;padding:8px 6px;text-align:center;font-size:clamp(14px,4vw,21px)}
 }
 @media(prefers-reduced-motion:reduce){.hotspot-menu{transition:none}}
 
