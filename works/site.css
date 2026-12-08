@@ -22,3 +22,22 @@ main section.leader img{width:100%;height:auto}
 main figure img{max-width:1000px}
 footer{padding:1.25rem;font-size:1rem}
 @media(max-width:700px){main{padding:1.5rem 1.25rem 2rem}nav{gap:.6rem 1rem}main section.leader{grid-template-columns:1fr;gap:1rem;margin:1.5rem 0 2rem}main section.leader img{max-width:280px}h1{font-size:2.65rem}h2{font-size:1.7rem}}
+
+
+/* Larger, accessible typography across all interior pages */
+html{font-size:22px}
+body{font-size:1rem;line-height:1.6}
+header{padding: .75rem 3vw}
+.brand{font-size:1.35rem}
+nav{gap:.55rem 1.1rem}
+nav a{font-size:.9rem;font-weight:600}
+main{max-width: none;width:100%;padding:1.5rem 5vw 2rem}
+h1{font-size:clamp(2.5rem,4.5vw,4rem);margin:.15em 0 .5em}
+h2{font-size:clamp(1.5rem,2.2vw,2.2rem)}
+.eyebrow{font-size:.85rem}
+main p,main li{font-size:1rem}
+main p{max-width:85ch}
+main section.leader{grid-template-columns:minmax(220px,320px) minmax(0,1fr);gap:2rem;margin:1.25rem 0 2rem}
+main section.leader p{max-width:75ch}
+footer{font-size:.85rem;padding:1rem}
+@media(max-width:700px){html{font-size:19px}header{padding:.8rem 1rem}nav a{font-size:.85rem}main{padding:1.25rem 1rem 2rem}main section.leader{grid-template-columns:1fr;gap:1rem}h1{font-size:2.5rem}}
