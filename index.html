@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Handley Works</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Lobster+Two:wght@400;700&display=swap" rel="stylesheet">
 <style>
   body {
     margin: 0;
@@ -127,28 +128,40 @@
   }
 
 
+
 .hotspot{position:absolute;z-index:3}
 .hotspot.open{z-index:10}
-.hotspot-trigger{display:block;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer;border-radius:8px}
+.hotspot-trigger{display:block;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
 .hotspot-trigger img{display:block;width:100%;height:100%;object-fit:contain}
 .hotspot-trigger:focus-visible{outline:3px solid #f5eee3;outline-offset:3px}
 .hotspot.logo{z-index:4}.hotspot.logo.open{z-index:10}
 .hotspot-city{left:47%;top:39%;width:21%;height:12%}
 .hotspot-shelter{left:69%;top:22%;width:28%;height:49%}
-.hotspot-menu{position:absolute;display:flex;flex-direction:column;gap:4px;padding:8px;width:max-content;max-width:min(300px,75vw);background:rgba(20,40,42,.92);border:1px solid rgba(245,238,227,.85);border-radius:6px;box-shadow:0 6px 20px #0003;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .16s ease}
-.hotspot.open .hotspot-menu{opacity:1;visibility:visible;pointer-events:auto}
-.hotspot-menu a{display:block;color:white;padding:9px 12px;font:600 clamp(12px,1.05vw,16px)/1.25 system-ui,sans-serif;text-decoration:none;border-radius:3px}
-.hotspot-menu a:hover,.hotspot-menu a:focus-visible{background:#4c969b;color:#101c1d;outline:2px solid #f5eee3}
-.hotspot-logo .hotspot-menu{left:100%;top:12%}
-.hotspot-city .hotspot-menu{bottom:100%;left:8%}
-.hotspot-shelter .hotspot-menu{top:0;right:0}
+.hotspot-menu{position:absolute;inset:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease}
+.hotspot.open .hotspot-menu{opacity:1;visibility:visible}
+.hotspot-menu a{position:absolute;display:block;pointer-events:auto;text-decoration:none;color:#183d40;font:400 clamp(15px,1.45vw,25px)/1.12 Anton,sans-serif;text-shadow:0 0 3px #f5eee3,0 0 8px #f5eee3;white-space:nowrap;transform-origin:center; padding:5px}
+.hotspot-menu a:hover,.hotspot-menu a:focus-visible{color:#a64222;text-decoration:underline;outline:2px solid #f5eee3;outline-offset:2px}
+.hotspot-logo a{font-family:'Lobster Two',cursive;font-weight:700;font-size:clamp(18px,1.7vw,29px)}
+.hotspot-logo a:nth-child(1){right:84%;top:37%;transform:rotate(33deg)}
+.hotspot-logo a:nth-child(2){right:68%;top:-1%;transform:rotate(52deg)}
+.hotspot-logo a:nth-child(3){left:78%;top:-3%;transform:rotate(-55deg)}
+.hotspot-city a:nth-child(1){left:-5%;bottom:100%;transform:rotate(-45deg);white-space:normal;width:clamp(130px,12vw,205px);text-align:center}
+.hotspot-city a:nth-child(2){left:43%;bottom:120%;transform:rotate(-45deg)}
+.hotspot-shelter a:nth-child(1){left:0;top:-9%;transform:rotate(-15deg);font-size:clamp(14px,1.4vw,24px)}
+.hotspot-shelter a:nth-child(2){left:30%;top:32%;white-space:normal;width:65%;text-align:center;font-size:clamp(18px,2vw,34px);color:#f5eee3;text-shadow:1px 2px 3px #151515,0 0 8px #151515}
+.hotspot-shelter a:nth-child(2):hover,.hotspot-shelter a:nth-child(2):focus-visible{color:#f5eee3}
 @media(max-width:640px),(max-width:950px) and (orientation:portrait){
 .hotspot-city{left:4%;top:32%;width:49%;height:17%}
 .hotspot-shelter{left:55%;top:12%;width:43%;height:36%}
-.hotspot-logo .hotspot-menu{left:100%;top:0;max-width:52vw}
-.hotspot-city .hotspot-menu{left:0;bottom:100%;max-width:66vw}
-.hotspot-shelter .hotspot-menu{right:0;top:100%;max-width:68vw}
-.hotspot-menu{padding:5px;gap:2px}.hotspot-menu a{font-size:13px;padding:9px}}
+.hotspot-menu a,.hotspot-logo a{font-size:clamp(13px,3.6vw,19px);white-space:normal;text-align:left;transform:none!important;padding:4px;line-height:1.15}
+.hotspot-logo a:nth-child(1){left:100%;right:auto;top:0;width:49vw}
+.hotspot-logo a:nth-child(2){left:100%;right:auto;top:35%;width:49vw}
+.hotspot-logo a:nth-child(3){left:100%;top:70%;width:49vw}
+.hotspot-city a:nth-child(1){left:4%;bottom:110%;width:48vw}
+.hotspot-city a:nth-child(2){left:4%;bottom:45%;width:48vw}
+.hotspot-shelter a:nth-child(1){left:-10%;top:-25%;width:44vw;font-size:clamp(13px,3.5vw,18px)}
+.hotspot-shelter a:nth-child(2){left:5%;top:32%;width:90%;font-size:clamp(14px,4vw,21px)}
+}
 @media(prefers-reduced-motion:reduce){.hotspot-menu{transition:none}}
 
 </style>
@@ -162,16 +175,16 @@
     <img class="logo handley-man" src="handleyman.png" alt="The Handley Man">
     <div class="hotspot logo handley-works hotspot-logo"><button type="button" class="hotspot-trigger" aria-label="Handley Works company information" aria-expanded="false" aria-controls="menu-logo"><img src="handleyworks.png" alt="Handley Works"></button><nav class="hotspot-menu" id="menu-logo" aria-label="Handley Works company information"><a href="works/about.html">About & Leadership</a><a href="works/procurement.html">Procurement</a><a href="works/contact.html">Contact</a></nav></div>
     <div class="hotspot hotspot-city"><button type="button" class="hotspot-trigger" aria-label="City skyline — development and housing" aria-expanded="false" aria-controls="menu-city"></button><nav class="hotspot-menu" id="menu-city" aria-label="City skyline — development and housing"><a href="works/development.html">Real Estate & Community Development</a><a href="works/housing.html">Housing & ADUs</a></nav></div>
-    <div class="hotspot hotspot-shelter"><button type="button" class="hotspot-trigger" aria-label="Bus shelter — transit and circular construction" aria-expanded="false" aria-controls="menu-shelter"></button><nav class="hotspot-menu" id="menu-shelter" aria-label="Bus shelter — transit and circular construction"><a href="works/transit.html">Transit & Public Infrastructure</a><a href="works/circular.html">Creative & Circular Construction</a></nav></div>
+    <div class="hotspot hotspot-shelter"><button type="button" class="hotspot-trigger" aria-label="Bus shelter — transit and circular construction" aria-expanded="false" aria-controls="menu-shelter"></button><nav class="hotspot-menu" id="menu-shelter" aria-label="Bus shelter — transit and circular construction"><a href="works/transit.html">Transit & Public Infrastructure</a><a href="works/circular.html">Creative &amp;<br>Circular<br>Construction</a></nav></div>
   </main>
 <script>
-const regions=Array.from(document.querySelectorAll('.hotspot'));
+const regions=Array.from(document.querySelectorAll('.hotspot')); let closeTimer;
 function setOpen(r,open){r.classList.toggle('open',open);r.querySelector('button').setAttribute('aria-expanded',String(open))}
-function openRegion(r){regions.forEach(x=>setOpen(x,x===r))}
+function openRegion(r){clearTimeout(closeTimer);regions.forEach(x=>setOpen(x,x===r))}
 regions.forEach(r=>{
 const b=r.querySelector('button');
 r.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')openRegion(r)});
-r.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!r.contains(document.activeElement))setOpen(r,false)});
+r.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!r.contains(document.activeElement))closeTimer=setTimeout(()=>setOpen(r,false),450)});
 b.addEventListener('click',()=>{if(r.classList.contains('open')){if(!matchMedia('(hover:hover) and (pointer:fine)').matches||b.matches(':focus-visible'))setOpen(r,false)}else openRegion(r)});
 r.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))openRegion(r)});
 r.addEventListener('focusout',e=>{if(!r.contains(e.relatedTarget))setOpen(r,false)});
